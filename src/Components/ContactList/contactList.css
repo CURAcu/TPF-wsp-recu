@@ -1,0 +1,52 @@
+.contact-list {
+    padding: 15px;
+    background-color: #3c1e00;
+    color: white;
+    min-height: 100vh;
+}
+
+.contact-list h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.contact-list form {
+    margin-bottom: 15px;
+}
+
+.contact-list input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #b75b00;
+    color: white;
+}
+
+.contact-list input:focus {
+    outline: none;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: clamp(10px, 1.5vw, 14px);
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: inherit;
+    background-color: #190d00;
+    border-radius: 10px;
+    padding: clamp(8px, 1.2vw, 12px);
+    transition: background-color 0.2s ease;
+}
+
+.contact-card:hover {
+    background-color: #b75b00;
+}
+
+.contact-card img {
+    width: clamp(44px, 6vw, 54px);
+    height: clamp(44px, 6vw, 54px);
+    border-radius: 50%;
+    object-fit: cover;
+}

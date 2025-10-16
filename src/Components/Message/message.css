@@ -1,0 +1,36 @@
+.message {
+    display: flex;
+    padding: 20px 20px 0 20px;
+    width: 100%;
+}
+
+.message-izq {
+    justify-content: flex-start;
+}
+
+.message-der {
+    justify-content: flex-end;
+}
+
+.message-izq div,
+.message-der div {
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 80px;
+    max-width: 60%;
+    color: white;
+    min-height: 55px;
+    display: inline-block;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.message-izq div {
+    background-color: rgb(71, 37, 12);
+    position: relative;
+}
+
+.message-der div {
+    background-color: rgb(163, 92, 59);
+    position: relative;
+}

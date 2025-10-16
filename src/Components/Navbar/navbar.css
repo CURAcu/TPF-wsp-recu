@@ -1,0 +1,61 @@
+.ws-rail {
+    background: #1f150f;
+    border-right: 1px solid #5a402d;
+    width: 72px;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    align-items: start;
+    justify-items: center;
+    padding: 10px 0;
+    height: 100vh;
+}
+
+.ws-rail-top {
+    display: grid;
+    gap: 12px;
+    width: 100%;
+    justify-items: center;
+    padding-top: 6px;
+}
+
+.ws-rail-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #5a402d;
+    background: #2b1d13;
+    color: #f3e9d2;
+    font-size: 16px;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.ws-rail-btn:hover {
+    filter: brightness(1.05);
+}
+
+.ws-rail-btn i {
+    font-size: 20px;
+    color: #f3e9d2;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.ws-rail-btn i:hover {
+    opacity: 0.8;
+}
+
+.ws-rail-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 8px;
+}
+
+.ws-rail-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
